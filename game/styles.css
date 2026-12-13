@@ -1,0 +1,17 @@
+/* Glasswater Ledger page shell: the whole game is drawn on one canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10222b; min-height: 100%; }
+body {
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, "Times New Roman", serif; color: #e8f2ee;
+}
+#stage { position: relative; width: min(100vw, 160vh); }
+#lake {
+  display: block; width: 100%; height: auto; aspect-ratio: 1280 / 800;
+  background: #7fb6c9; cursor: crosshair; touch-action: none;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+}
+#fallback {
+  position: absolute; inset: auto 12px 8px 12px; margin: 0; text-align: center;
+  font-size: 13px; color: rgba(232, 242, 238, 0.0); pointer-events: none;
+}
